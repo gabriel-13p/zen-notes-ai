@@ -1,0 +1,5 @@
+{
+  "name": "Zen Notes AI",
+  "description": "Una aplicación de notas moderna, rápida e intuitiva diseñada tanto para uso personal como profesional. Cuenta con una interfaz limpia y minimalista con soporte para Markdown, categorías, etiquetas y modo oscuro, todo sincronizado localmente en tu navegador.",
+  "requestFramePermissions": []
+}
